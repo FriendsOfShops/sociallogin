@@ -1,0 +1,19 @@
+{
+  "name": "friendsofshops/sociallogin",
+  "description": "Social authentication module for PrestaShop 9.",
+  "type": "prestashop-module",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "firebase/php-jwt": "^6.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "FriendsOfShops\\SocialLogin\\": "src/"
+    }
+  },
+  "config": {
+    "preferred-install": "dist",
+    "sort-packages": true
+  }
+}
